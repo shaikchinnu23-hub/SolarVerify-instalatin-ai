@@ -1,0 +1,10 @@
+project_id = "hygusqlembtctmojgmlu"
+
+[functions.analyze-solar]
+verify_jwt = false
+
+[functions.solar-support-chat]
+verify_jwt = false
+
+[functions.search-products]
+verify_jwt = false
